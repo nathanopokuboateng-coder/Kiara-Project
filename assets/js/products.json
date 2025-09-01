@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "name": "SOFT LEATHER JACKETS",
+        "description": "Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Quibusdam, <br> quo laudantium?",
+        "photo": "../assets/images/banner-image-2.jpg",
+        "categoryId": 2,
+        "isFeatured": true
+    },
+    {
+      
+          "id": 2,
+         "name": "SOFT LEATHER JACKETS",
+        "description": "Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Quibusdam, <br> quo laudantium?",
+        "photo": "../assets/images/banner-image-3.jpg",
+        "categoryId": 2
+    },
+    {
+        "id": 3,
+        "name": "SOFT LEATHER JACKETS",
+        "description": "Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Quibusdam, <br> quo laudantium?",
+        "photo": "../assets/images/banner-image-4.jpg",
+        "categoryId": 2
+    },
+     {
+        "id": 4,
+        "name": "SOFT LEATER JACKETS",
+        "description": "Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Quibusdam, <br> quo laudantium?",
+        "price": 29.99,
+        "photo": "../assets/images/IMG_6180.jpg",
+        "categoryId": 2
+    },
+    {
+        "id": 5,
+        "name": "SHOP FOR WOMEN",
+        "description": "Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Quibusdam, <br> quo laudantium?",
+        "photo": "../assets/images/IMG_6182.jpg",
+        "categoryId": 2
+    },
+    
+    {
+        "id": 6,
+        "name": "SHOP FOR MEN",
+        "description": "Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Quibusdam, <br> quo laudantium?",
+        "photo": "../assets/images/cat-item1.jpg",
+        "categoryId": 1,
+        "isFeatured": true
+    },
+    {
+        "id": 7,
+        "name": "SHOP FOR WOMEN",
+        "description": "Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Quibusdam, <br> quo laudantium?",
+        "photo": "../assets/images/cat-item2.jpg",
+        "categoryId": 1
+    },
+   
+    {
+        "id": 8,
+        "name": "SHOP ACCESSORIES",
+        "description": "Devices and gadgets",
+        "price": 29.99,
+        "photo": "../assets/images/cat-item3.jpg",
+        "categoryId": 1
+    },
+    {
+        "id": 9,
+        "name": "DARK FLORISH ON-PIECE",
+        "description": "Printed and digital books",
+        "price": 65.00,
+        "photo": "../assets/images/product-item-1.jpg",
+        "categoryId": 3,
+        "isFeatured": true
+    },
+    {
+        "id": 10,
+        "name": "BAGGY SHIRTS",
+        "description": "Apparel and accessories",
+        "price": 95.00,
+        "photo": "../assets/images/product-item-2.jpg",
+        "categoryId": 3
+    },
+    {
+        "id": 11,
+        "name": "COTTON OFF-WHITE SHIRT",
+        "description": "Furniture and kitchenware",
+        "price": 75.00,
+        "photo": "../assets/images/product-item-3.jpg",
+        "categoryId": 3
+    },
+    {
+        "id": 12,
+        "name": "HAND MADE CROP SWEATER",
+        "description": "Sporting goods and outdoor gear",
+        "price": 130.00,
+        "photo": "../assets/images/product-item-6.jpg",
+        "categoryId": 3
+    },
+    {
+        "id": 13,
+        "name": "Brown Skirt",
+        "description": "Devices and gadgets",
+        "price": 29.99,
+        "photo": "../assets/images/product-item-10.jpg",
+        "categoryId": 4
+    },
+    {
+        "id": 14,
+        "name": "Dark Top",
+        "description": "Printed and digital books",
+        "price": 19.99,
+        "photo": "../assets/images/cat-item1.jpg",
+        "categoryId": 4,
+        "isFeatured": true
+    },
+    {
+        "id": 15,
+        "name": "Calvin Klein",
+        "description": "Apparel and accessories",
+        "price": 39.99,
+        "photo": "../assets/images/calvin.jpg",
+        "categoryId": 4
+    },
+    {
+        "id": 16,
+        "name": "Top Man",
+        "description": "Furniture and kitchenware",
+        "price": 49.99,
+        "photo": "../assets/images/kiyosaki.jpg",
+        "categoryId": 4,
+        "isFeatured": true
+    }
+]

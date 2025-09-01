@@ -1,0 +1,39 @@
+[
+    {
+        "id": 1,
+        "name": "HOME",
+        "description": "Devices and gadgets",
+        "categoryId": 1
+    },
+    {
+        "id": 2,
+        "name": "SHOP",
+        "description": "Printed and digital books",
+        "categoryId": 1
+    },
+    {
+        "id": 3,
+        "name": "BLOG",
+        "description": "Apparel and accessories",
+        "categoryId": 1
+    },
+    {
+        "id": 4,
+        "name": "PAGES",
+        "description": "Furniture and kitchenware",
+        "categoryId": 1
+    },
+    
+    {
+        "id": 5,
+        "name": "BLOG",
+        "description": "Furniture and kitchenware",
+        "categoryId": 1
+    },
+    {
+        "id": 6,
+        "name": "CONTACT",
+        "description": "Sporting goods and outdoor gear",
+        "categoryId": 1
+    }
+]

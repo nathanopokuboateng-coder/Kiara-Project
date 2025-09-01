@@ -1,0 +1,124 @@
+[
+{
+        "id": 7,
+        "name": "HOME LAYOUT 1",
+        "description": "Devices and gadgets",
+        "categoryId": 2
+    },
+    {
+        "id": 8,
+        "name": "HOME LAYOUT 2",
+        "description": "Printed and digital books",
+        "categoryId": 2
+    },
+    {
+        "id": 9,
+        "name": "HOME LAYOUT 3",
+        "description": "Apparel and accessories",
+        "categoryId": 2
+    },
+    {
+        "id": 10,
+        "name": "HOME LAYOUT 4",
+        "description": "Furniture and kitchenware",
+        "categoryId": 2
+    },
+    
+    {
+        "id": 11,
+        "name": "SHOP SIDEBAR",
+        "description": "Furniture and kitchenware",
+        "categoryId": 3
+    },
+    {
+        "id": 12,
+        "name": "SHOP THREE COLUMN",
+        "description": "Sporting goods and outdoor gear",
+        "categoryId": 3
+    },
+    {
+        "id": 13,
+        "name": "SHOP THREE COLUMN WIDE",
+        "description": "Devices and gadgets",
+        "categoryId": 3
+    },
+    {
+        "id": 14,
+        "name": "SHOP FOUR COLUMN",
+        "description": "Printed and digital books",
+        "categoryId": 3
+    },
+    {
+        "id": 15,
+        "name": "SHOP FOUR COLUMN WIDE",
+        "description": "Apparel and accessories",
+        "categoryId": 3
+    },
+    {
+        "id": 16,
+        "name": "SHOP SIX COLUMN",
+        "description": "Furniture and kitchenware",
+        "categoryId": 3
+    },
+    {
+        "id": 17,
+        "name": "SHOP SIX COLUMN WIDE",
+        "description": "Sporting goods and outdoor gear",
+        "categoryId": 3
+    },
+    {
+        "id": 18,
+        "name": "SINGLE PRODUCT",
+        "description": "Devices and gadgets",
+        "categoryId": 3
+    },
+    {
+        "id": 19,
+        "name": "SINGLE PRODUCT V2",
+        "description": "Printed and digital books",
+        "categoryId": 3
+    },
+    {
+        "id": 20,
+        "name": "BLOG CLASSIC",
+        "description": "Apparel and accessories",
+        "categoryId": 4
+    },
+    
+    {
+        "id": 21,
+        "name": "BLOG GRID WITH SIDEBAR",
+        "description": "Furniture and kitchenware",
+        "categoryId": 4
+    },
+    {
+        "id": 22,
+        "name": "BLOG GRID FOUR COLUMN",
+        "description": "Sporting goods and outdoor gear",
+        "categoryId": 4
+    },
+    {
+        "id": 23,
+        "name": "BLOG NO SIDEBAR",
+        "description": "Devices and gadgets",
+        "categoryId": 4
+    },
+    {
+        "id": 24,
+        "name": "BLOG RIGHT SIDEBAR",
+        "description": "Printed and digital books",
+        "categoryId": 4
+    },
+    {
+        "id": 25,
+        "name": "SINGLE POST",
+        "description": "Apparel and accessories",
+        "categoryId": 4
+    },
+    {
+        "id": 26,
+        "name": "SINGLE POST NO SIDEBAR",
+        "description": "Furniture and kitchenware",
+        "categoryId": 4
+    }
+]
