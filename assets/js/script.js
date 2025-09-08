@@ -34,19 +34,28 @@ async function loadCategories() {
       items: filteredProducts,
       startIndex: 0,
       renderProduct: function () {
+         if (!products) {
+                    console.error("Products container not found in the DOM.");
+                    return;
+                }
+
         
         let html = '';
+         html = `
+            <button id="prev-product-btn" class="button" ${this.startIndex === 0 ? 'disabled' : ''}><<</button>
+          `;
         const endIndex = Math.min(this.startIndex + visibleCount, this.items.length);
         for (let i = this.startIndex; i < endIndex; i++) {
           const item = this.items[i];
           html += `        
             <div class="product-categories">
+            
                 <div class="product-category">
                     <figure>
                         <a href="coming.soon.html?id=${item.id}">
-                            <img src="${item.photo}" class="img-fluid" width="400" height="300" alt="${item.name}">
+                            <img src="${item.photo}" class="img-fluid" width="380" height="500" alt="${item.name}">
                             <figcaption>
-                            <h6>${item.name}</h6>
+                            <h3>${item.name}</h3>
                               <p>${item.description}</p>
                             </figcaption>
                         </a>
@@ -56,9 +65,7 @@ async function loadCategories() {
         `;
         }
         html = `
-
-            <button id="prev-product-btn" class="button" ${this.startIndex === 0 ? 'disabled' : ''}><<</button>
-              ${html}
+          ${html}
             <button id="next-product-btn" class="button" ${endIndex >= this.items.length ? 'disabled' : ''}>>></button>
           `;
         container.innerHTML = html;
@@ -126,11 +133,11 @@ async function loadArrival() {
           <div class="product-item">
               <figure>
                   <a href="coming.soon.html?id=${item.id}">
-                      <img src="${item.photo}" class="img-fluid" width="400" height="300" alt="${item.name}">
+                      <img src="${item.photo}" class="img-fluid" width="300" height="400" alt="${item.name}">
                   </a>
                   <figcaption>
                           <h3>${item.name}</h3>
-                          <p>${item.price}</p>
+                          <p>$${item.price}</p>
                       </figcaption>
               </figure>
           </div>
@@ -267,7 +274,7 @@ async function loadCategoryProducts() {
 <div class="col-md-3 col-sm-12 text-center">
 <a href="single-product.html?id=${item.id}">
 <div class="card">
-<img src="${item.photo}" width="400" height="300" class="inner-img" />
+<img src="${item.photo}" width="400" height="500" class="inner-img" />
 </div>
 <h6>${item.name}</h6>
 </a>
